@@ -1,0 +1,18 @@
+[
+  {
+    "package": "ntriples",
+    "url": "https://github.com/dataobservatory-eu/ntriples"
+  },
+  {
+    "package": "fscontext",
+    "url": "https://github.com/dataobservatory-eu/fscontext"
+  },
+  {
+    "package": "betwixt",
+    "url": "https://github.com/dataobservatory-eu/betwixt"
+  },
+  {
+    "package": "retroharmonize",
+    "url": "https://github.com/dataobservatory-eu/retroharmonize"
+  }  
+]
