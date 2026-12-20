@@ -14,5 +14,9 @@
   {
     "package": "retroharmonize",
     "url": "https://github.com/dataobservatory-eu/retroharmonize"
-  }  
+  }, 
+  {
+  "package": "warc",
+  "url": "https://github.com/dataobservatory-eu/warc"
+  }
 ]
